@@ -1,19 +1,19 @@
 {
-    "version": "0.48.1",
+    "version": "0.49.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/conn3xorg/conn3x/releases/download/v0.48.1/conn3x_0.48.1_windows_amd64.zip",
+            "url": "https://github.com/conn3xorg/conn3x/releases/download/v0.49.0/conn3x_0.49.0_windows_amd64.zip",
             "bin": [
                 "conn3x.exe"
             ],
-            "hash": "fbddb1a3c14345f7932c17da86019d2c4d085b6114bca826e43a6c2ae9775745"
+            "hash": "f989d04a7f09d6e9241deb1da03d87fbb75505a4d8a6f05aee408a67aa7b7516"
         },
         "arm64": {
-            "url": "https://github.com/conn3xorg/conn3x/releases/download/v0.48.1/conn3x_0.48.1_windows_arm64.zip",
+            "url": "https://github.com/conn3xorg/conn3x/releases/download/v0.49.0/conn3x_0.49.0_windows_arm64.zip",
             "bin": [
                 "conn3x.exe"
             ],
-            "hash": "72e99ce2b6dd15723dc06e075b8989fc7c6515e44afbe7ae26d1fcc0125dd94c"
+            "hash": "b6c82870c420e56350660a31f90a7e83285a8c8c71c41108eddccd25ff6f7029"
         }
     },
     "homepage": "https://conn3x.org",
